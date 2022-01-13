@@ -22,4 +22,4 @@ Postgres is an object-relational database, while MySQL is a purely relational da
 **Postgres handles concurrency better than MySQL for multiple reasons:**
 
 Postgres implements Multiversion Concurrency Control (MVCC) without read locks Postgres supports parallel query plans that can use multiple CPUs/cores Postgres can create indexes in a non-blocking way (through the CREATE INDEX CONCURRENTLY syntax), and it can create partial indexes (for example, if you have a model with soft deletes, you can create an index that ignores records marked as deleted) Postgres is known for protecting data integrity at the transaction level. This makes it less vulnerable to data corruption.
-***
+
