@@ -27,7 +27,7 @@ role to mitigate issues such as deprecated API versions and exposed debug endpoi
 ***
 
 ### Security Misconfiguration 
- default, incomplete or ad-hoc configurations, open cloud storage, misconfigured HTTP headers, unnecessary HTTP methods, permissive Cross-Origin resource sharing (CORS), and verbose error messages containing sensitive information.
+using **default**, incomplete or ad-hoc configurations, **open cloud storag**e, misconfigured **HTTP headers** , unnecessary **HTTP methods** , permissive Cross-Origin resource sharing (**CORS**), and **verbose error messages** containing sensitive information.
 
 * Using Dynamic application security testing (DAST)
 * Disabling the use of default passwords
