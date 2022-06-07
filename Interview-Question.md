@@ -50,6 +50,7 @@ weak reference in java ? [Sopra]
 what are your architectural beliefs and takeaway from previous project 
 
 why Cassandra is fast?
+https://www.linkedin.com/pulse/why-cassandra-writes-faster-than-traditional-rdbms-vishal-kharjul
 
 Design a custom scheduler job framework
 
