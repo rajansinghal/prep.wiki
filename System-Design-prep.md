@@ -9,3 +9,6 @@ https://github.com/gitgik/distributed-system-design/blob/master/designing_api_ra
 ### Food Delievery
 
 https://upvey.com/technology/interview/system-design/design-architecture-food-delivery-service-like-swiggy-or-ubereats/
+
+### System design 
+http://highscalability.com/blog/2022/1/17/designing-tinder.html
