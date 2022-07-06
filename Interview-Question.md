@@ -55,3 +55,22 @@ https://www.linkedin.com/pulse/why-cassandra-writes-faster-than-traditional-rdbm
 Design a custom scheduler job framework
 
 
+***
+
+
+### TW
+
+Latest issue in spring boot with respect to java version 
+Restricting access using reflection , which will not allow spring to work 
+
+Best way of bean injection in spring
+
+isn't anti pattern to create object of private variable outside of that class by spring ?
+
+AoP with reflection working in transaction 
+
+
+
+
+
+
