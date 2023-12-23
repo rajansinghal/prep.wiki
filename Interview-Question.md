@@ -13,7 +13,12 @@ securing https if some one has a root certificate
 
 polygloat micro services
 
+why Redis is fast
+https://levelup.gitconnected.com/4-reasons-why-single-threaded-redis-is-so-fast-414e0106f921
+https://notes.shichao.io/unp/ch6/
 
+why kafka is fast
+https://blog.bytebytego.com/p/why-is-kafka-so-fast-how-does-it#:~:text=The%20network%20thread%20uses%20zero,reasons%20why%20Kafka%20is%20fast.
 ***
 
 ### EuroFin
