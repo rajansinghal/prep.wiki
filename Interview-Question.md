@@ -83,6 +83,8 @@ AoP with reflection working in transaction
 
 ***
 ### good reference
+
+Java memory model 
 https://medium.com/@MrAndroid/java-multithreading-part-1-java-memory-model-fb8e0cfab9d3
 https://www.linkedin.com/pulse/java-memory-management-garbage-collection-alphadot-tech/
 
