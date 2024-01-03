@@ -81,8 +81,10 @@ isn't anti pattern to create object of private variable outside of that class by
 
 AoP with reflection working in transaction 
 
-
-
+***
+### good reference
+https://medium.com/@MrAndroid/java-multithreading-part-1-java-memory-model-fb8e0cfab9d3
+https://www.linkedin.com/pulse/java-memory-management-garbage-collection-alphadot-tech/
 
 
 
