@@ -88,5 +88,6 @@ Java memory model
 https://medium.com/@MrAndroid/java-multithreading-part-1-java-memory-model-fb8e0cfab9d3
 https://www.linkedin.com/pulse/java-memory-management-garbage-collection-alphadot-tech/
 
-
+Oauth 1.0 and Oauth2.0 diff
+https://medium.com/identity-beyond-borders/oauth-1-0-vs-oauth-2-0-e36f8924a835
 
