@@ -91,3 +91,5 @@ https://www.linkedin.com/pulse/java-memory-management-garbage-collection-alphado
 ### Oauth 1.0 and Oauth2.0 diff
 https://medium.com/identity-beyond-borders/oauth-1-0-vs-oauth-2-0-e36f8924a835
 
+### SAGA
+https://medium.com/design-microservices-architecture-with-patterns/saga-pattern-for-microservices-distributed-transactions-7e95d0613345
