@@ -97,4 +97,5 @@ AoP with reflection working in transaction
 ### Sapient
 
 12 factored
+
 Denormalization
