@@ -4,6 +4,16 @@ https://stackoverflow.com/questions/12346326/cap-theorem-availability-and-partit
 ### OSI Layer
 https://bytebytego.com/guides/what-is-osi-model/
 
+How to remember the name of the layers 
+L1# APPLICATION
+L2# PRESENTATION (Se for session, Ta for transport, N for network)
+L3# SESSION
+L4# TRANSPORT
+L5# NETWORK
+L6# DATA LINK LAYER
+L7# PHYSICAL 
+
+***
 https://medium.com/streamthoughts/apache-kafka-rebalance-protocol-or-the-magic-behind-your-streams-applications-e94baf68e4f2
 https://medium.com/bakdata/solving-my-weird-kafka-rebalancing-problems-c05e99535435
 https://www.confluent.io/blog/kafka-consumer-multi-threaded-messaging/
