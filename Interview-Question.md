@@ -1,3 +1,6 @@
+### CAP explaination
+https://stackoverflow.com/questions/12346326/cap-theorem-availability-and-partition-tolerance
+
 https://medium.com/streamthoughts/apache-kafka-rebalance-protocol-or-the-magic-behind-your-streams-applications-e94baf68e4f2
 https://medium.com/bakdata/solving-my-weird-kafka-rebalancing-problems-c05e99535435
 https://www.confluent.io/blog/kafka-consumer-multi-threaded-messaging/
