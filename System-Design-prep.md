@@ -12,3 +12,6 @@ https://upvey.com/technology/interview/system-design/design-architecture-food-de
 
 ### System design 
 http://highscalability.com/blog/2022/1/17/designing-tinder.html
+
+### Messaging
+https://newsletter.systemdesign.one/p/whatsapp-system-design
