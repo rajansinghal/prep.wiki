@@ -5,13 +5,13 @@ https://stackoverflow.com/questions/12346326/cap-theorem-availability-and-partit
 https://bytebytego.com/guides/what-is-osi-model/
 
 How to remember the name of the layers 
-L1# APPLICATION
-L2# PRESENTATION (Se for session, Ta for transport, N for network)
-L3# SESSION
-L4# TRANSPORT
-L5# NETWORK
-L6# DATA LINK LAYER
-L7# PHYSICAL 
+* L7# APPLICATION
+* L6# PRESENTATION (Se for session, Ta for transport, N for network)
+* L5# SESSION
+* L4# TRANSPORT
+* L3# NETWORK
+* L2# DATA LINK LAYER
+* L1# PHYSICAL 
 
 ***
 https://medium.com/streamthoughts/apache-kafka-rebalance-protocol-or-the-magic-behind-your-streams-applications-e94baf68e4f2
