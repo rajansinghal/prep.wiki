@@ -14,11 +14,30 @@ How to remember the name of the layers
 * L1# PHYSICAL 
 
 ***
+### KAFKA
+
 https://medium.com/streamthoughts/apache-kafka-rebalance-protocol-or-the-magic-behind-your-streams-applications-e94baf68e4f2
+
 https://medium.com/bakdata/solving-my-weird-kafka-rebalancing-problems-c05e99535435
+
 https://www.confluent.io/blog/kafka-consumer-multi-threaded-messaging/
 
-kafka ordering of msg from producer end (https://medium.com/latentview-data-services/how-to-use-apache-kafka-to-guarantee-message-ordering-ac2d00da6c22)
+https://www.linkedin.com/pulse/why-kafka-so-fast-aman-gupta
+
+**Kafka Sequencing**
+
+Kafka ordering of msg from producer end (https://medium.com/latentview-data-services/how-to-use-apache-kafka-to-guarantee-message-ordering-ac2d00da6c22)
+
+**why kafka is fast**
+https://blog.bytebytego.com/p/why-is-kafka-so-fast-how-does-it#:~:text=The%20network%20thread%20uses%20zero,reasons%20why%20Kafka%20is%20fast.
+
+**kafka use-cases**
+
+https://www.upsolver.com/blog/apache-kafka-use-cases-when-to-use-not
+
+
+***
+### DATABASE
 
 use case of cassandra https://blog.pythian.com/cassandra-use-cases/
 
@@ -34,14 +53,11 @@ https://levelup.gitconnected.com/4-reasons-why-single-threaded-redis-is-so-fast-
 
 https://notes.shichao.io/unp/ch6/
 
-why kafka is fast
-https://blog.bytebytego.com/p/why-is-kafka-so-fast-how-does-it#:~:text=The%20network%20thread%20uses%20zero,reasons%20why%20Kafka%20is%20fast.
 
-https://www.linkedin.com/pulse/why-kafka-so-fast-aman-gupta
 
-kafka use-cases
 
-https://www.upsolver.com/blog/apache-kafka-use-cases-when-to-use-not
+
+
 
 ### good reference
 
